@@ -2,7 +2,11 @@
 <img src="https://i.imgur.com/Clzj7Xs.png" alt="osTicket logo"/>
 </p>
 
-<h1>osTicket - Prerequisites and Installation</h1>
+<h2>What is osTicket?</h2>
+
+osTicket is an open-source help desk and ticketing system that lets organizations manage customer support requests by converting emails, phone calls, and web form submissions into organized, trackable tickets 
+
+<h2>osTicket - Prerequisites and Installation</h2>
 This tutorial outlines the prerequisites and installation of the open-source help desk ticketing system osTicket.<br />
 
 
