@@ -61,3 +61,22 @@ Now we need to install a web server
 
 - Click the + button to the left of Internet Information Services
   - Go to Internet Information Services/World Wide Web Services/Application Development Services
+  - Select “CGI”
+
+<img width="975" height="518" alt="image" src="https://github.com/user-attachments/assets/7c6a193f-bd20-44c1-9062-2cd00d94e646" />
+
+- Open the osTicket-installation-Files folder
+  - Double-click:  PHPManagerForIIS_V1.5.0 to install
+  - Double-click:  rewrite_amd64_en-US.msi to install
+  - Double-click:  VC_redist.x86 to install
+  - Double-click:  mysql-5.5.62-win32 to install
+    - Choose Setup Type:  Typical
+  - Launch Configuration Wizard (after install)
+  - Standard Configuration
+  - Username: root
+  - Password: root
+
+- Create the directory C: \PHP
+  - Right-click Start/File Explorer
+  - Open C: drive
+  - Create new folder called “PHP”
