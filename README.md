@@ -120,4 +120,11 @@ In the case of osTicket, extensions provide additional functionality that allows
   - php_intl.dll
   - php_opcache.dll
 
+<img width="1448" height="756" alt="image" src="https://github.com/user-attachments/assets/945a798b-3790-4247-8c32-8a21fa06b7e6" />
 
+Rename: ost-config.php
+- From: C:\inetpub\wwwroot\osTicket\include\ost-sampleconfig.php
+- To: C:\inetpub\wwwroot\osTicket\include\ost-config.php
+
+Assign Permissions: ost-config.php
+- 
