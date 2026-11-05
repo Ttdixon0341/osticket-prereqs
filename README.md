@@ -65,23 +65,23 @@ Now we need to install a web server
 
 <img width="975" height="518" alt="image" src="https://github.com/user-attachments/assets/7c6a193f-bd20-44c1-9062-2cd00d94e646" />
 
-- Open the osTicket-installation-Files folder
-  - Double-click:  PHPManagerForIIS_V1.5.0 to install
-  - Double-click:  rewrite_amd64_en-US.msi to install
-  - Double-click:  VC_redist.x86 to install
-  - Double-click:  mysql-5.5.62-win32 to install
-    - Choose Setup Type:  Typical
-  - Launch Configuration Wizard (after install)
-  - Standard Configuration
-  - Username: root
-  - Password: root
+Open the osTicket-installation-Files folder
+- Double-click:  PHPManagerForIIS_V1.5.0 to install
+- Double-click:  rewrite_amd64_en-US.msi to install
+- Double-click:  VC_redist.x86 to install
+- Double-click:  mysql-5.5.62-win32 to install
+  - Choose Setup Type:  Typical
+- Launch Configuration Wizard (after install)
+- Standard Configuration
+- Username: root
+- Password: root
 
-- Create the directory C: \PHP
-  - Right-click Start/File Explorer
-  - Open C: drive
-  - Create new folder called “PHP”
+Create the directory C: \PHP
+- Right-click Start/File Explorer
+- Open C: drive
+- Create new folder called “PHP”
 
-- Open the osTicket-Installation-Files folder
-  - unzip php-7.3.8-nts-Win32-VC15-x86.zip into the “C:\PHP” folder
+Open the osTicket-Installation-Files folder
+- unzip php-7.3.8-nts-Win32-VC15-x86.zip into the “C:\PHP” folder
 - Left-click Start, type “iss”
   - Open Internet Information Services (ISS) Manager as an Admin
