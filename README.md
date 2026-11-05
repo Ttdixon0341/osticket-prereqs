@@ -102,3 +102,12 @@ Install osTicket-v1.15.8
 - Unzip osTicket-v1.15.8
 - Copy upload folder into c:\inetpub\wwwroot
 - Once copied, rename upload folder to "osTicket"
+
+Several extensions required for osTicket to function properly will now be enabled and loaded.
+
+__What is an extension?__
+
+An extension is an additional software component that adds specific functionality to an application. Think of it as an add-on that provides features or capabilities the application needs to operate correctly.
+
+In the case of osTicket, extensions provide additional functionality that allows the system to perform certain tasks, such as processing data, connecting to databases, and handling specific operations.
+
