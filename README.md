@@ -93,3 +93,12 @@ Open the osTicket-Installation-Files folder
 
 <img width="1462" height="759" alt="image" src="https://github.com/user-attachments/assets/8a2157bf-7ef8-4638-98be-20cddc718b7a" />
 
+- Within the Internet Information Services (IIS) Manager, on the right/upper corner you will see "Manager Server".  You are going to click STOP.  Once it stops click START (We are restarting the ISS so the changes take effect)
+
+<img width="1471" height="772" alt="image" src="https://github.com/user-attachments/assets/87f641ee-a78c-4ed4-8964-7c295c3ea07a" />
+
+Install osTicket-v1.15.8
+- Open the osTicket-installation-Files folder
+- Unzip osTicket-v1.15.8
+- Copy upload folder into c:\inetpub\wwwroot
+- Once copied, rename upload folder to "osTicket"
