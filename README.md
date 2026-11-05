@@ -132,3 +132,6 @@ Assign Permissions: ost-config.php
 - Click on Disable inheritance, (Remove all inherited permissions from this object)
 - Click Add, Select a principle
 - Type "everyone", click Check Names, click OK
+- Select Full Control, click OK
+
+<img width="1061" height="658" alt="image" src="https://github.com/user-attachments/assets/989c20ea-d705-4ae2-b97d-148ff3dea0fb" />
