@@ -135,3 +135,39 @@ Assign Permissions: ost-config.php
 - Select Full Control, click OK
 
 <img width="1061" height="658" alt="image" src="https://github.com/user-attachments/assets/989c20ea-d705-4ae2-b97d-148ff3dea0fb" />
+
+Giving Everyone full control is for training purposes only
+
+Return to Internet Information Services (ISS) Manager as an Admin
+- Go to sites/Default Web Site/osTicket
+- On the right, click “Browse *:80”
+- At the bottom click Continue
+  - Create a Help Desk name, Default Email (receives emails from customers)
+
+- Admin User
+  - Put yourself for Admin User (first name/last name)
+  - Email (must be different than Default Email)
+  - Username:  adminuser
+  - Password:  Password1
+
+(Keep this screen open for now)
+
+Open osTicket-installation-Files folder
+- Install HeidiSQL_12.3.0.6589_Setup
+  - Click New
+  - User: root
+  - Password: root
+  - Click Open
+  - Right-click Unnamed/create new/Database
+  - Name: osTicket, click OK
+
+<img width="1198" height="758" alt="image" src="https://github.com/user-attachments/assets/62b369ab-4d7c-4420-b01d-a73c39feab97" />
+
+Return to the osTicket browser
+- mySQLDatabase: osTicket
+- mySQL Username: root
+- mySQL Password: root
+- Click Install Now
+
+<img width="1129" height="906" alt="image" src="https://github.com/user-attachments/assets/88dde9e6-9e9a-4e38-9bbd-07a44f0479d8" />
+
