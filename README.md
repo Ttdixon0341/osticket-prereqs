@@ -127,4 +127,8 @@ Rename: ost-config.php
 - To: C:\inetpub\wwwroot\osTicket\include\ost-config.php
 
 Assign Permissions: ost-config.php
-- 
+- Right-click ost-config.php, select Properties
+- Click on Security tab, select Advanced
+- Click on Disable inheritance, (Remove all inherited permissions from this object)
+- Click Add, Select a principle
+- Type "everyone", click Check Names, click OK
