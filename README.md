@@ -41,3 +41,8 @@ This tutorial outlines the prerequisites and installation of the open-source hel
     - (you might have to change the Size* choose anything with 2 vcpus, 8 GiB memory)
 
 <img width="975" height="844" alt="image" src="https://github.com/user-attachments/assets/ef18ca10-f72b-413f-a39f-c093615a238f" />
+
+- Username:  labuser
+  - Password:  osTicketPassword1!
+  - Select the check box at the bottom
+  - Select “Review & Create”, then “Create”
