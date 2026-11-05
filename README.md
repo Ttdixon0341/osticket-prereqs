@@ -71,7 +71,7 @@ Open the osTicket-installation-Files folder
 - Double-click:  VC_redist.x86 to install
 - Double-click:  mysql-5.5.62-win32 to install
   - Choose Setup Type:  Typical
-- Launch Configuration Wizard (after install)
+  - Launch Configuration Wizard (after install)
 - Standard Configuration
 - Username: root
 - Password: root
