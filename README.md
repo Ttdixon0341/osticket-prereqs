@@ -87,4 +87,9 @@ Open the osTicket-Installation-Files folder
   - Open Internet Information Services (ISS) Manager as an Admin
 
 <img width="975" height="501" alt="image" src="https://github.com/user-attachments/assets/99036cac-53c6-4382-b5ee-f15f7c370392" />
+
 - Click "Register a new PHP version"
+- Path is C:\PHP\php-cgi.exe
+
+<img width="1462" height="759" alt="image" src="https://github.com/user-attachments/assets/8a2157bf-7ef8-4638-98be-20cddc718b7a" />
+
