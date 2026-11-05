@@ -51,3 +51,13 @@ __!! NOTE: It is NOT good practice to put passwords like this in plain/readable 
 
 - Log into the osTicket VM via Remote Desktop using its public IP address
 - Within the VM (osticket-vm), download the osTicket-Installation-Files.zip.  From the Downloads folder, move the zip file to your Desktop.  Unzip it onto your VM's desktop. The folder should be called “osTicket-Installation-Files”
+
+Now we need to install a web server 
+- Go to Start/Control Panel/Programs/Uninstall a Program
+- On the left side, click on ‘Turn Windows features on or off’
+- Select “Internet Information Services”
+
+<img width="975" height="548" alt="image" src="https://github.com/user-attachments/assets/591014ad-cf87-4f48-b6dd-65f5d65f9af4" />
+
+- Click the + button to the left of Internet Information Services
+  - Go to Internet Information Services/World Wide Web Services/Application Development Services
