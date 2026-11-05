@@ -111,3 +111,13 @@ An extension is an additional software component that adds specific functionalit
 
 In the case of osTicket, extensions provide additional functionality that allows the system to perform certain tasks, such as processing data, connecting to databases, and handling specific operations.
 
+- Return to Internet Information Services (ISS) Manager as an Admin
+- Go to site/Default Web Site/osTicket
+  - Click on PHP Manager
+  - Click Enable or Disable an extension.
+- Enable these extensions:
+  - php_imap.dll
+  - php_intl.dll
+  - php_opcache.dll
+
+
