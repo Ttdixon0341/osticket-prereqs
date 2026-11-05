@@ -80,3 +80,8 @@ Now we need to install a web server
   - Right-click Start/File Explorer
   - Open C: drive
   - Create new folder called “PHP”
+
+- Open the osTicket-Installation-Files folder
+  - unzip php-7.3.8-nts-Win32-VC15-x86.zip into the “C:\PHP” folder
+- Left-click Start, type “iss”
+  - Open Internet Information Services (ISS) Manager as an Admin
