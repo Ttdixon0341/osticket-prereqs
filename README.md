@@ -85,3 +85,6 @@ Open the osTicket-Installation-Files folder
 - unzip php-7.3.8-nts-Win32-VC15-x86.zip into the “C:\PHP” folder
 - Left-click Start, type “iss”
   - Open Internet Information Services (ISS) Manager as an Admin
+
+<img width="975" height="501" alt="image" src="https://github.com/user-attachments/assets/99036cac-53c6-4382-b5ee-f15f7c370392" />
+- Click "Register a new PHP version"
