@@ -64,9 +64,8 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 
 __!! NOTE: It is NOT good practice to put passwords like this in plain/readable text in any documentation, ever. Best practice is to use a password manager to store passwords, such as KeePass, LastPass, or NordPass. Passwords will continue to be listed in these documents for ease of use, but please just keep security and password managers in mind, especially when it comes to working in the real world.__
 
-- Log into the osTicket VM via Remote Desktop using its public IP address
-- Go to the search bar at the top and type "Virtual Machine". You should see your VM you just created.
-- Copy the public IP address
+- Return to the search bar at the top of the screen and again type "Virtual Machine". You should see your VM you just created.
+- Write down the public IP address
 <br><br>
 <img width="1836" height="802" alt="Screenshot 2026-12-07 163327" src="https://github.com/user-attachments/assets/874ef365-3bd1-431b-b808-13406e5ecb04" />
 <br><br>
