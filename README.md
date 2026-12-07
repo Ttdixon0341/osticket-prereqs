@@ -110,18 +110,20 @@ Within Remote Desktop Connection, type in the osTicket VM public IP address you 
 <img width="1235" height="1042" alt="Screenshot 2026-12-07 145630" src="https://github.com/user-attachments/assets/1370f678-3c5c-4ae6-a866-0b6b07a2e12b" />
 <br><br>
 
-Now we need to install a web server 
-- Go to Start/Control Panel/Programs/Uninstall a Program
+Now we need to install a web server
+- Within the osTicket VM, go to Start/Control Panel/Programs/Uninstall a Program
 - On the left side, click on ‘Turn Windows features on or off’
-- Select “Internet Information Services”
+- Select 'Internet Information Services'
+<br><br>
+<img width="1644" height="1068" alt="Screenshot 2026-12-07 150619" src="https://github.com/user-attachments/assets/48a0a77c-384e-41ea-8c2a-2e9b984160d8" />
+<br><br>
 
-<img width="975" height="548" alt="image" src="https://github.com/user-attachments/assets/591014ad-cf87-4f48-b6dd-65f5d65f9af4" />
-
-- Click the + button to the left of Internet Information Services
+- Click the + button to the left of 'Internet Information Services'
   - Go to Internet Information Services/World Wide Web Services/Application Development Services
-  - Select “CGI”
-
-<img width="975" height="518" alt="image" src="https://github.com/user-attachments/assets/7c6a193f-bd20-44c1-9062-2cd00d94e646" />
+  - Select “CGI”, hit OK
+<br><br>
+<img width="1433" height="767" alt="Screenshot 2026-12-07 151041" src="https://github.com/user-attachments/assets/b8c74f1a-0ac8-4c42-9d21-ce7be9dfe939" />
+<br><br>
 
 Open the osTicket-installation-Files folder
 - Double-click:  PHPManagerForIIS_V1.5.0 to install
