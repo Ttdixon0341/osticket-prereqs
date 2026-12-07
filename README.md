@@ -17,7 +17,7 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 
 <h2>Operating Systems Used </h2>
 
-- Windows 10</b> (21H2)
+- Windows 11</b> (26H2)
 
 <h2>List of Prerequisites</h2>
 
@@ -65,6 +65,31 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 __!! NOTE: It is NOT good practice to put passwords like this in plain/readable text in any documentation, ever. Best practice is to use a password manager to store passwords, such as KeePass, LastPass, or NordPass. Passwords will continue to be listed in these documents for ease of use, but please just keep security and password managers in mind, especially when it comes to working in the real world.__
 
 - Log into the osTicket VM via Remote Desktop using its public IP address
+- Go to the search bar at the top and type "Virtual Machine". You should see your VM you just created.
+- Copy the public IP address
+<br><br>
+<img width="1836" height="802" alt="Screenshot 2026-12-07 163327" src="https://github.com/user-attachments/assets/874ef365-3bd1-431b-b808-13406e5ecb04" />
+<br><br>
+
+- Within your computer, left-click on Start Menu. Type "Remote Desktop Connection". Select it.
+<br><br>
+<img width="1235" height="985" alt="Screenshot 2026-12-07 163759" src="https://github.com/user-attachments/assets/b95eba1e-157e-450f-b1fc-fa85babc63d0" />
+<br><br>
+
+Within Remote Desktop Connection, type in the osTicket VM public IP address you copied from earlier. Hit 'Connect'
+<br><br>
+<img width="1020" height="610" alt="Screenshot 2026-12-07 164227" src="https://github.com/user-attachments/assets/b273d966-bb28-4872-ae61-3d08e216b53b" />
+<br><br>
+
+- Click 'More choices'
+- Click 'Use a different account'
+- Username: labuser
+- Password: osTicketPassword1!
+- Hit OK
+<br><br>
+<img width="1081" height="943" alt="Screenshot 2026-12-07 164752" src="https://github.com/user-attachments/assets/ad922eb7-1e6a-48b0-a680-ad5540ef5f42" />
+<br><br>
+
 - Within the VM (osticket-vm), download the osTicket-Installation-Files.zip.  From the Downloads folder, move the zip file to your Desktop.  Unzip it onto your VM's desktop. The folder should be called “osTicket-Installation-Files”
 
 Now we need to install a web server 
