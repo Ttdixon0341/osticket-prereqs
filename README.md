@@ -36,7 +36,7 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <img width="1360" height="897" alt="Screenshot 2026-12-07 141433" src="https://github.com/user-attachments/assets/41abc0f7-3dd7-4113-92a5-030991782bce" />
 <br><br>
 
-- Next to Resource Group * select Create new
+- Next to Resource Group* select 'Create new'
 - Name*:  osTicket
 <br><br>
 <img width="1228" height="871" alt="Screenshot 2026-12-07 142611" src="https://github.com/user-attachments/assets/189e0c80-7d04-4c07-8429-9cb02734b3ff" />
@@ -45,7 +45,7 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 - Virtual machine name*:  osTicket-VM
 - Region*:  (US) East US (or whatever Region you prefer)
 - Image*:  Windows 11 Pro (26H2) – x64 Gen2
-  - (you might have to change the Size*. Choose anything with 2 vcpus, 8 GiB memory)
+  - (you might have to change the Size*. If so click 'See all images'. Choose anything with 2 vcpus, 8 GiB memory)
 <br><br>
 <img width="1420" height="878" alt="Screenshot 2026-12-07 143230" src="https://github.com/user-attachments/assets/6ca0e95c-bcfa-4ac8-a44c-e464308bf570" />
 <br><br>
