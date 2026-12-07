@@ -89,7 +89,7 @@ Within Remote Desktop Connection, type in the osTicket VM public IP address you 
 <img width="1081" height="943" alt="Screenshot 2026-12-07 164752" src="https://github.com/user-attachments/assets/ad922eb7-1e6a-48b0-a680-ad5540ef5f42" />
 <br><br>
 
-- Within the VM (osticket-vm), download the [osTicket-Installation-Files.zip](https://github.com/Ttdixon0341/osticket-prereqs/releases/tag/V1.0).  From the Downloads folder, move the zip file to your Desktop.  Unzip it onto your VM's desktop. The folder should be called “osTicket-Installation-Files”
+- Within the VM (osticket-vm), download the [osTicket-Installation-Files.zip](https://github.com/Ttdixon0341/osticket-prereqs/releases/download/V1.0/osTicket-Installation-Files.zip).  From the Downloads folder, move the zip file to your Desktop.  Unzip it onto your VM's desktop. The folder should be called “osTicket-Installation-Files”
 
 Now we need to install a web server 
 - Go to Start/Control Panel/Programs/Uninstall a Program
