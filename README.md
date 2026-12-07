@@ -111,7 +111,7 @@ Within Remote Desktop Connection, type in the osTicket VM public IP address you 
 <br><br>
 
 Now we need to install a web server
-- Within the osTicket VM, go to Start/Control Panel/Programs/Uninstall a Program
+- Within the osTicket VM, go to Start/Control Panel/Programs/Programs and Features
 - On the left side, click on ‘Turn Windows features on or off’
 - Select 'Internet Information Services'
 <br><br>
