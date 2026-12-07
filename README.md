@@ -70,7 +70,7 @@ __!! NOTE: It is NOT good practice to put passwords like this in plain/readable 
 <img width="1836" height="802" alt="Screenshot 2026-12-07 163327" src="https://github.com/user-attachments/assets/874ef365-3bd1-431b-b808-13406e5ecb04" />
 <br><br>
 
-- Within your computer, left-click on Start Menu. Type "Remote Desktop Connection". Select it.
+- Click the Start Menu. Type "Remote Desktop Connection". Select it.
 <br><br>
 <img width="1235" height="985" alt="Screenshot 2026-12-07 163759" src="https://github.com/user-attachments/assets/b95eba1e-157e-450f-b1fc-fa85babc63d0" />
 <br><br>
