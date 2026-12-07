@@ -100,7 +100,15 @@ Within Remote Desktop Connection, type in the osTicket VM public IP address you 
 <img width="1920" height="1080" alt="Screenshot 2026-12-07 144246" src="https://github.com/user-attachments/assets/e0d40331-fe2a-4c0f-9d57-18f00ffc6b41" />
 <br><br>
 
-- Unzip it onto your VM's desktop. The folder should be called “osTicket-Installation-Files”
+- Right-click the zip file, click 'Extract All'
+<br><br>
+<img width="963" height="1035" alt="Screenshot 2026-12-07 145023" src="https://github.com/user-attachments/assets/05f82723-ebc1-415f-b549-279fbf7c8475" />
+<br><br>
+
+- Unselect "Show extracted files when complete". Click 'Extract'.
+<br><br>
+<img width="1235" height="1042" alt="Screenshot 2026-12-07 145630" src="https://github.com/user-attachments/assets/1370f678-3c5c-4ae6-a866-0b6b07a2e12b" />
+<br><br>
 
 Now we need to install a web server 
 - Go to Start/Control Panel/Programs/Uninstall a Program
