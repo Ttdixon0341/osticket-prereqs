@@ -57,7 +57,7 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <br><br>
 
 - Select the check box at the bottom
-- Select “Review & Create”, then “Create”
+- Select 'Review & Create', then 'Create'
 <br><br>
 <img width="1153" height="925" alt="Screenshot 2026-12-07 162316" src="https://github.com/user-attachments/assets/d6beecc8-73d3-4450-9173-6670dc157912" />
 <br><br>
