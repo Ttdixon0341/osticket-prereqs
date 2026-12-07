@@ -32,19 +32,22 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 - Open Azure
 - Go to “search” at the top and type “Virtual Machines”
 - Select 'Create +' and select Virtual Machine
-<br>
+<br><br>
 <img width="1360" height="897" alt="Screenshot 2026-12-07 141433" src="https://github.com/user-attachments/assets/41abc0f7-3dd7-4113-92a5-030991782bce" />
-<br>
+<br><br>
 
 - Name*:  osTicket
-  - Virtual machine name*:  osTicket-VM
+- Virtual machine name*:  osTicket-VM
+<br><br>
 <img width="975" height="736" alt="image" src="https://github.com/user-attachments/assets/1062651b-c9d7-4abe-a938-b25e2cfb38b5" />
+<br><br>
 
-   - Region*:  (US) East US (or whatever Region you prefer)
-  - Image*:  Windows 11 Pro (26H2) – x64 Gen2
-    - (you might have to change the Size* choose anything with 2 vcpus, 8 GiB memory)
-
+- Region*:  (US) East US (or whatever Region you prefer)
+- Image*:  Windows 11 Pro (26H2) – x64 Gen2
+  - (you might have to change the Size* choose anything with 2 vcpus, 8 GiB memory)
+<br><br>
 <img width="975" height="844" alt="image" src="https://github.com/user-attachments/assets/ef18ca10-f72b-413f-a39f-c093615a238f" />
+<br><br>
 
 - Username:  labuser
   - Password:  osTicketPassword1!
