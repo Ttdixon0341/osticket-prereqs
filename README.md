@@ -45,15 +45,22 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 - Virtual machine name*:  osTicket-VM
 - Region*:  (US) East US (or whatever Region you prefer)
 - Image*:  Windows 11 Pro (26H2) – x64 Gen2
-  - (you might have to change the Size*. If so click 'See all images'. Choose anything with 2 vcpus, 8 GiB memory)
 <br><br>
 <img width="1420" height="878" alt="Screenshot 2026-12-07 143230" src="https://github.com/user-attachments/assets/6ca0e95c-bcfa-4ac8-a44c-e464308bf570" />
 <br><br>
 
+- Size*. Click 'See all sizes'. Choose anything with 2 vcpus, 8 GiB memory
 - Username:  labuser
 - Password:  osTicketPassword1!
+<br><br>
+<img width="1422" height="850" alt="Screenshot 2026-12-07 162047" src="https://github.com/user-attachments/assets/9663c764-d31c-443b-975a-b960d15a32c4" />
+<br><br>
+
 - Select the check box at the bottom
 - Select “Review & Create”, then “Create”
+<br><br>
+<img width="1153" height="925" alt="Screenshot 2026-12-07 162316" src="https://github.com/user-attachments/assets/d6beecc8-73d3-4450-9173-6670dc157912" />
+<br><br>
 
 __!! NOTE: It is NOT good practice to put passwords like this in plain/readable text in any documentation, ever. Best practice is to use a password manager to store passwords, such as KeePass, LastPass, or NordPass. Passwords will continue to be listed in these documents for ease of use, but please just keep security and password managers in mind, especially when it comes to working in the real world.__
 
