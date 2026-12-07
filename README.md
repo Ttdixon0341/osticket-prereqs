@@ -51,9 +51,9 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <br><br>
 
 - Username:  labuser
-  - Password:  osTicketPassword1!
-  - Select the check box at the bottom
-  - Select “Review & Create”, then “Create”
+- Password:  osTicketPassword1!
+- Select the check box at the bottom
+- Select “Review & Create”, then “Create”
 
 __!! NOTE: It is NOT good practice to put passwords like this in plain/readable text in any documentation, ever. Best practice is to use a password manager to store passwords, such as KeePass, LastPass, or NordPass. Passwords will continue to be listed in these documents for ease of use, but please just keep security and password managers in mind, especially when it comes to working in the real world.__
 
