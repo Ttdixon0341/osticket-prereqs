@@ -43,15 +43,11 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <br><br>
 
 - Virtual machine name*:  osTicket-VM
-<br><br>
-<img width="975" height="736" alt="image" src="https://github.com/user-attachments/assets/1062651b-c9d7-4abe-a938-b25e2cfb38b5" />
-<br><br>
-
 - Region*:  (US) East US (or whatever Region you prefer)
 - Image*:  Windows 11 Pro (26H2) – x64 Gen2
-  - (you might have to change the Size* choose anything with 2 vcpus, 8 GiB memory)
+  - (you might have to change the Size*. Choose anything with 2 vcpus, 8 GiB memory)
 <br><br>
-<img width="975" height="844" alt="image" src="https://github.com/user-attachments/assets/ef18ca10-f72b-413f-a39f-c093615a238f" />
+<img width="1420" height="878" alt="Screenshot 2026-12-07 143230" src="https://github.com/user-attachments/assets/6ca0e95c-bcfa-4ac8-a44c-e464308bf570" />
 <br><br>
 
 - Username:  labuser
