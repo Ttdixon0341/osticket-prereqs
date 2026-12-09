@@ -150,7 +150,6 @@ Open the osTicket-installation-Files folder
 <br><br>
 
 - Keep clicking 'Next'
-- Username: root
 - Password: root
 - Keep clicking 'Next', then 'Execute'
 <br><br>
