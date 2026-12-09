@@ -140,6 +140,10 @@ Open the osTicket-installation-Files folder
 <br><br>
 
 - Select 'Launch the MySQL Instance Configuration Wizard, click 'Finish'
+<br><br>
+<img width="1455" height="776" alt="Screenshot 2026-12-09 103539" src="https://github.com/user-attachments/assets/ac0757e0-97b0-4989-9a83-ea1782bcfcdb" />
+<br><br>
+
 - Select 'Standard Configuration'
 <br><br>
 <img width="1462" height="787" alt="Screenshot 2026-12-09 102609" src="https://github.com/user-attachments/assets/6d4be178-50af-42a1-be89-976f8c3e3073" />
