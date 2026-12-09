@@ -120,21 +120,38 @@ Now we need to install a web server
 
 - Click the + button to the left of 'Internet Information Services'
   - Go to Internet Information Services/World Wide Web Services/Application Development Services
-  - Select “CGI”, hit OK
+  - Select 'CGI', hit OK
 <br><br>
 <img width="1433" height="767" alt="Screenshot 2026-12-07 151041" src="https://github.com/user-attachments/assets/b8c74f1a-0ac8-4c42-9d21-ce7be9dfe939" />
 <br><br>
 
 Open the osTicket-installation-Files folder
-- Double-click:  PHPManagerForIIS_V1.5.0 to install
+- Double-click:  PHPManagerForIIS_V1.5.0 to install (say YES to everything during installation)
 - Double-click:  rewrite_amd64_en-US.msi to install
 - Double-click:  VC_redist.x86 to install
+<br><br>
+<img width="1467" height="787" alt="Screenshot 2026-12-09 103129" src="https://github.com/user-attachments/assets/d1cc76fb-5fc1-4b63-8670-a2a87e8d80b8" />
+<br><br>
+
 - Double-click:  mysql-5.5.62-win32 to install
   - Choose Setup Type:  Typical
-  - Launch Configuration Wizard (after install)
-- Standard Configuration
+<br><br>
+<img width="1538" height="861" alt="Screenshot 2026-12-09 102205" src="https://github.com/user-attachments/assets/0c2e9855-3428-4e6c-8a05-70f9517309be" />
+<br><br>
+
+- Select 'Launch the MySQL Instance Configuration Wizard, click 'Finish'
+- Select 'Standard Configuration'
+<br><br>
+<img width="1462" height="787" alt="Screenshot 2026-12-09 102609" src="https://github.com/user-attachments/assets/6d4be178-50af-42a1-be89-976f8c3e3073" />
+<br><br>
+
+- Keep clicking 'Next'
 - Username: root
 - Password: root
+- Keep clicking 'Next', then 'Execute'
+<br><br>
+<img width="1472" height="796" alt="Screenshot 2026-12-09 102849" src="https://github.com/user-attachments/assets/6928ec76-65f5-42c3-b523-22033734a368" />
+<br><br>
 
 Create the directory C: \PHP
 - Right-click Start/File Explorer
