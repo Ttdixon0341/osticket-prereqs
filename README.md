@@ -198,14 +198,14 @@ Create the directory C: \PHP
 
 -Double-click 'PHP Manager
 <br><br>
-<img width="1463" height="765" alt="Screenshot 2026-12-10 074335" src="https://github.com/user-attachments/assets/98fb0226-14c4-41dc-9a3b-82a5105adf68" />
+
 <br><br>
 
-
 - Click "Register a new PHP version"
-- Path is C:\PHP\php-cgi.exe
-
-<img width="1462" height="759" alt="image" src="https://github.com/user-attachments/assets/8a2157bf-7ef8-4638-98be-20cddc718b7a" />
+- Type 'C:\PHP\php-cgi.exe', hit OK
+<br><br>
+<img width="1508" height="819" alt="Screenshot 2026-12-10 075401" src="https://github.com/user-attachments/assets/41d3a088-2a7b-42cc-b902-f494bef712fa" />
+<br><br>
 
 - Within the Internet Information Services (IIS) Manager, on the right/upper corner you will see "Manager Server".  You are going to click STOP.  Once it stops click START (We are restarting the ISS so the changes take effect)
 
