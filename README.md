@@ -157,12 +157,41 @@ Open the osTicket-installation-Files folder
 <br><br>
 
 Create the directory C: \PHP
-- Right-click Start/File Explorer
-- Open C: drive
-- Create new folder called “PHP”
+- Within your osTicket VM, right-click Start/File Explorer
+<br><br>
+<img width="713" height="1074" alt="Screenshot 2026-12-10 064720" src="https://github.com/user-attachments/assets/0ffafe4d-d79a-49e9-a597-5cd2eee6dcca" />
+<br><br>
 
-Open the osTicket-Installation-Files folder
-- unzip php-7.3.8-nts-Win32-VC15-x86.zip into the “C:\PHP” folder
+- Double-click on 'OS (C:)' to open it
+- Right-click anywhere on the screen, select 'New', then 'Folder'
+<br><br>
+<img width="1169" height="1068" alt="Screenshot 2026-12-10 064822" src="https://github.com/user-attachments/assets/eb91f6e8-ebeb-4bd0-b67b-ced9aa0fd06b" />
+<br><br>
+
+- Name the new folder called “PHP”, hit Enter
+<br><br>
+<img width="1163" height="1074" alt="Screenshot 2026-12-10 064853" src="https://github.com/user-attachments/assets/b8ba57a4-c35f-423b-b6d3-9b160865e979" />
+<br><br>
+
+- Open the 'osTicket-Installation-Files folder'
+- Right-click on 'php-7.3.8-nts-Win32-VC15-x86.zip'
+- Select 'Extract All'
+<br><br>
+<img width="1192" height="1008" alt="Screenshot 2026-12-10 065625" src="https://github.com/user-attachments/assets/583ea4b0-6c58-461f-b3d8-2ce00e54b2cc" />
+<br><br>
+
+- Click on 'browse'
+<br><br>
+<img width="779" height="648" alt="Screenshot 2026-12-10 065650" src="https://github.com/user-attachments/assets/71ca853f-3cc0-4e22-91c3-39ba42583eed" />
+<br><br>
+
+- Double-click on 'OS (C:)'
+- Select the 'PHP' folder, click on 'Select Folder', 'Extract' (this should have the unzipped data placed inside the PHP folder)
+<br><br>
+<img width="994" height="663" alt="Screenshot 2026-12-10 065724" src="https://github.com/user-attachments/assets/685aec5d-e592-468a-b6f6-c46eb0eddbcb" />
+<br><br>
+
+-  into the “C:\PHP” folder
 - Left-click Start, type “iss”
   - Open Internet Information Services (ISS) Manager as an Admin
 
