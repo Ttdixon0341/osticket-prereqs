@@ -207,6 +207,11 @@ Create the directory C: \PHP
 <img width="1508" height="819" alt="Screenshot 2026-12-10 075401" src="https://github.com/user-attachments/assets/41d3a088-2a7b-42cc-b902-f494bef712fa" />
 <br><br>
 
+-Left-click 'osTicket-VM'. On the right side of the screen click 'restart'
+<br><br>
+<img width="1439" height="751" alt="Screenshot 2026-12-10 080109" src="https://github.com/user-attachments/assets/2ba35068-c2bf-4240-b8d7-862bdb5a230c" />
+<br><br>
+
 - Within the Internet Information Services (IIS) Manager, on the right/upper corner you will see "Manager Server".  You are going to click STOP.  Once it stops click START (We are restarting the ISS so the changes take effect)
 
 <img width="1471" height="772" alt="image" src="https://github.com/user-attachments/assets/87f641ee-a78c-4ed4-8964-7c295c3ea07a" />
