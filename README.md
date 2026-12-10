@@ -191,11 +191,16 @@ Create the directory C: \PHP
 <img width="994" height="663" alt="Screenshot 2026-12-10 065724" src="https://github.com/user-attachments/assets/685aec5d-e592-468a-b6f6-c46eb0eddbcb" />
 <br><br>
 
--  into the “C:\PHP” folder
-- Left-click Start, type “iss”
-  - Open Internet Information Services (ISS) Manager as an Admin
+- Left-click Start, type “IIS”, select 'Run as Administrator'
+<br><br>
+<img width="989" height="989" alt="Screenshot 2026-12-10 074043" src="https://github.com/user-attachments/assets/aca747b6-d65a-4133-8981-7b3ac0f6a286" />
+<br><br>
 
-<img width="975" height="501" alt="image" src="https://github.com/user-attachments/assets/99036cac-53c6-4382-b5ee-f15f7c370392" />
+-Double-click 'PHP Manager
+<br><br>
+<img width="1463" height="765" alt="Screenshot 2026-12-10 074335" src="https://github.com/user-attachments/assets/98fb0226-14c4-41dc-9a3b-82a5105adf68" />
+<br><br>
+
 
 - Click "Register a new PHP version"
 - Path is C:\PHP\php-cgi.exe
