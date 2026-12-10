@@ -198,7 +198,7 @@ Create the directory C: \PHP
 
 -Double-click 'PHP Manager
 <br><br>
-
+<img width="1463" height="765" alt="Screenshot 2026-12-10 074335" src="https://github.com/user-attachments/assets/c48cd663-8943-4bc2-81a1-d88e8b013262" />
 <br><br>
 
 - Click "Register a new PHP version"
