@@ -213,20 +213,20 @@ Create the directory C: \PHP
 <br><br>
 
 Install osTicket-v1.15.8
-- Go to 
+- Go into the osTicket-Installation-Files
 - Right-click 'osTicket-v1.15.8'. Select 'Extract All', hit 'Extract'.
 <br><br>
 <img width="1188" height="931" alt="Screenshot 2026-12-14 140811" src="https://github.com/user-attachments/assets/fbbe563a-ec89-464f-a289-0719ba6c4ab2" />
 <br><br>
 
-- Right-click the unzipped version of osTicket-v1.15.0. Click on 'Copy'
+- Go into the unzipped version of osTicket-v1.15.0. Right-click on 'upload', Click on 'Copy'
 <br><br>
-<img width="1053" height="960" alt="Screenshot 2026-12-14 141155" src="https://github.com/user-attachments/assets/0346a7f9-34e2-4775-b506-b8b72e94cdf4" />
+<img width="1169" height="928" alt="Screenshot 2026-12-14 142628" src="https://github.com/user-attachments/assets/72a2e2c0-c38e-4115-a904-31ae46c38eff" />
 <br><br>
 
 - Paste the file into c:\inetpub\wwwroot
 <br><br>
-<img width="1151" height="812" alt="Screenshot 2026-12-14 141856" src="https://github.com/user-attachments/assets/b4f09e87-04c9-467b-bac0-8d3519b1e8ff" />
+<img width="1129" height="872" alt="Screenshot 2026-12-14 143200" src="https://github.com/user-attachments/assets/85e8ce80-f8c5-4c01-8f7f-eaea1a76eba2" />
 <br><br>
 
 - Once copied, rename upload folder to "osTicket"
