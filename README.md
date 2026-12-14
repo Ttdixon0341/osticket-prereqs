@@ -260,21 +260,22 @@ In the case of osTicket, extensions provide additional functionality that allows
   - php_intl.dll
   - php_opcache.dll
 
-
-
 Rename: ost-config.php
-- From: C:\inetpub\wwwroot\osTicket\include\ost-sampleconfig.php
-- To: C:\inetpub\wwwroot\osTicket\include\ost-config.php
+- Go to C:\inetpub\wwwroot\osTicket\include\ost-sampleconfig.php
+- Rename 'ost-sampleconfig.php' to 'ost-config.php'
+<br><br>
+<img width="1168" height="1014" alt="Screenshot 2026-12-14 150017" src="https://github.com/user-attachments/assets/cf47738e-a295-4b7e-9e9f-0ae03a38a64f" />
+<br><br>
 
 Assign Permissions: ost-config.php
-- Right-click ost-config.php, select Properties
+- Right-click 'ost-config.php', select Properties
 - Click on Security tab, select Advanced
 - Click on Disable inheritance, (Remove all inherited permissions from this object)
 - Click Add, Select a principle
 - Type "everyone", click Check Names, click OK
 - Select Full Control, click OK
 
-
+31:00
 
 Giving Everyone full control is for training purposes only
 
