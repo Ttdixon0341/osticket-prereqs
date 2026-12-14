@@ -207,13 +207,13 @@ Create the directory C: \PHP
 <img width="1508" height="819" alt="Screenshot 2026-12-10 075401" src="https://github.com/user-attachments/assets/41d3a088-2a7b-42cc-b902-f494bef712fa" />
 <br><br>
 
--Left-click 'osTicket-VM'. On the right side of the screen click 'restart'. (We are restarting the ISS so the changes take effect)
+-Left-click 'osTicket-VM'. On the right side of the screen click 'restart'. (We are restarting the IIS so the changes take effect)
 <br><br>
 <img width="1439" height="751" alt="Screenshot 2026-12-10 080109" src="https://github.com/user-attachments/assets/2ba35068-c2bf-4240-b8d7-862bdb5a230c" />
 <br><br>
 
 Install osTicket-v1.15.8
-- Open the osTicket-installation-Files folder again.
+- Go to 
 - Right-click 'osTicket-v1.15.8'. Select 'Extract All', hit 'Extract'.
 <br><br>
 <img width="1188" height="931" alt="Screenshot 2026-12-14 140811" src="https://github.com/user-attachments/assets/fbbe563a-ec89-464f-a289-0719ba6c4ab2" />
