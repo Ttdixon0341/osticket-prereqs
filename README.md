@@ -207,19 +207,28 @@ Create the directory C: \PHP
 <img width="1508" height="819" alt="Screenshot 2026-12-10 075401" src="https://github.com/user-attachments/assets/41d3a088-2a7b-42cc-b902-f494bef712fa" />
 <br><br>
 
--Left-click 'osTicket-VM'. On the right side of the screen click 'restart'
+-Left-click 'osTicket-VM'. On the right side of the screen click 'restart'. (We are restarting the ISS so the changes take effect)
 <br><br>
 <img width="1439" height="751" alt="Screenshot 2026-12-10 080109" src="https://github.com/user-attachments/assets/2ba35068-c2bf-4240-b8d7-862bdb5a230c" />
 <br><br>
 
-- Within the Internet Information Services (IIS) Manager, on the right/upper corner you will see "Manager Server".  You are going to click STOP.  Once it stops click START (We are restarting the ISS so the changes take effect)
-
-<img width="1471" height="772" alt="image" src="https://github.com/user-attachments/assets/87f641ee-a78c-4ed4-8964-7c295c3ea07a" />
-
 Install osTicket-v1.15.8
-- Open the osTicket-installation-Files folder
-- Unzip osTicket-v1.15.8
-- Copy upload folder into c:\inetpub\wwwroot
+- Open the osTicket-installation-Files folder again.
+- Right-click 'osTicket-v1.15.8'. Select 'Extract All', hit 'Extract'.
+<br><br>
+<img width="1188" height="931" alt="Screenshot 2026-12-14 140811" src="https://github.com/user-attachments/assets/fbbe563a-ec89-464f-a289-0719ba6c4ab2" />
+<br><br>
+
+- Right-click the unzipped version of osTicket-v1.15.0. Click on 'Copy'
+<br><br>
+<img width="1053" height="960" alt="Screenshot 2026-12-14 141155" src="https://github.com/user-attachments/assets/0346a7f9-34e2-4775-b506-b8b72e94cdf4" />
+<br><br>
+
+- Paste the file into c:\inetpub\wwwroot
+<br><br>
+<img width="1151" height="812" alt="Screenshot 2026-12-14 141856" src="https://github.com/user-attachments/assets/b4f09e87-04c9-467b-bac0-8d3519b1e8ff" />
+<br><br>
+
 - Once copied, rename upload folder to "osTicket"
 
 Several extensions required for osTicket to function properly will now be enabled and loaded.
@@ -230,7 +239,7 @@ An extension is an additional software component that adds specific functionalit
 
 In the case of osTicket, extensions provide additional functionality that allows the system to perform certain tasks, such as processing data, connecting to databases, and handling specific operations.
 
-- Return to Internet Information Services (ISS) Manager as an Admin
+- Return to Internet Information Services (IIS) Manager as an Admin
 - Go to site/Default Web Site/osTicket
   - Click on PHP Manager
   - Click Enable or Disable an extension.
