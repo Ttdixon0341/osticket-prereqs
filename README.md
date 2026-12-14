@@ -239,16 +239,28 @@ An extension is an additional software component that adds specific functionalit
 
 In the case of osTicket, extensions provide additional functionality that allows the system to perform certain tasks, such as processing data, connecting to databases, and handling specific operations.
 
-- Return to Internet Information Services (IIS) Manager as an Admin
-- Go to site/Default Web Site/osTicket
-  - Click on PHP Manager
-  - Click Enable or Disable an extension.
-- Enable these extensions:
-  - php_imap.dll
+- Return to Internet Information Services (IIS) Manager as an Admin. Once again click on 'restart' (like you did before)
+- Within IIS, click the arrow to the left of 'Sites', than the arrow to the left of 'Default Web Site'. Double-click on 'osTicket'
+- Click on PHP Manager
+<br><br>
+<img width="1500" height="793" alt="Screenshot 2026-12-14 144421" src="https://github.com/user-attachments/assets/3b0c18cf-5243-4f6a-a4c4-768b8a25a0da" />
+<br><br>
+
+- Click Enable or Disable an extension.
+<br><br>
+<img width="1508" height="812" alt="Screenshot 2026-12-14 144713" src="https://github.com/user-attachments/assets/3995e149-a7e3-4e82-8524-6d97909a5157" />
+<br><br>
+
+- Find 'php_imap.dll'. Left-click it. Click 'enable'
+<br><br>
+<img width="1499" height="811" alt="Screenshot 2026-12-14 144923" src="https://github.com/user-attachments/assets/e35235f9-834a-4b95-ba9b-191e886638a4" />
+<br><br>
+
+- Repeat the process with:
   - php_intl.dll
   - php_opcache.dll
 
-<img width="1448" height="756" alt="image" src="https://github.com/user-attachments/assets/945a798b-3790-4247-8c32-8a21fa06b7e6" />
+
 
 Rename: ost-config.php
 - From: C:\inetpub\wwwroot\osTicket\include\ost-sampleconfig.php
@@ -262,7 +274,7 @@ Assign Permissions: ost-config.php
 - Type "everyone", click Check Names, click OK
 - Select Full Control, click OK
 
-<img width="1061" height="658" alt="image" src="https://github.com/user-attachments/assets/989c20ea-d705-4ae2-b97d-148ff3dea0fb" />
+
 
 Giving Everyone full control is for training purposes only
 
@@ -289,7 +301,7 @@ Open osTicket-installation-Files folder
   - Right-click Unnamed/create new/Database
   - Name: osTicket, click OK
 
-<img width="1198" height="758" alt="image" src="https://github.com/user-attachments/assets/62b369ab-4d7c-4420-b01d-a73c39feab97" />
+
 
 Return to the osTicket browser
 - mySQLDatabase: osTicket
@@ -297,5 +309,5 @@ Return to the osTicket browser
 - mySQL Password: root
 - Click Install Now
 
-<img width="1129" height="906" alt="image" src="https://github.com/user-attachments/assets/88dde9e6-9e9a-4e38-9bbd-07a44f0479d8" />
+
 
