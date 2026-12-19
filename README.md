@@ -369,4 +369,8 @@ Return to the osTicket browser
 <img width="1528" height="1007" alt="Screenshot 2026-12-19 073433" src="https://github.com/user-attachments/assets/c4e2f85a-f5d4-480d-b68d-a116f50b93c7" />
 <br><br>
 
+- To sign in as an admin user go to http://localhost/osTicket/scp/login.php
+ - Username: Adminuser
+ - Password: Password1
+To sign in as a normal employee (End User) to create a "ticket" go to http://localhost/osTicket/
 
