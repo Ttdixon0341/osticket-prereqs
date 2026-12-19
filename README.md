@@ -294,6 +294,7 @@ Assign Permissions: ost-config.php
 <br><br>
 
 - Type "everyone", click Check Names, click OK
+  - (This is for training purposes only, so the lab will work)
 <br><br>
 <img width="678" height="382" alt="Screenshot 2026-12-19 064025" src="https://github.com/user-attachments/assets/d5da799e-1d5a-4166-811c-038d82de99ca" />
 <br><br>
@@ -303,38 +304,69 @@ Assign Permissions: ost-config.php
 <img width="1243" height="748" alt="Screenshot 2026-12-19 064105" src="https://github.com/user-attachments/assets/1d67b0d2-dae6-4ef8-a409-b914ee5a4dcc" />
 <br><br>
 
+<br><br>
 Giving Everyone full control is for training purposes only
+<br><br>
 
-Return to Internet Information Services (ISS) Manager as an Admin
+Return to Internet Information Services (IIS), Run as Administrator
 - Go to sites/Default Web Site/osTicket
 - On the right, click “Browse *:80”
-- At the bottom click Continue
-  - Create a Help Desk name, Default Email (receives emails from customers)
+<br><br>
+<img width="1452" height="760" alt="Screenshot 2026-12-19 070018" src="https://github.com/user-attachments/assets/fee48982-db8c-4dbb-8901-c5f4d1e17b51" />
+<br><br>
 
+- At the bottom click 'Continue'
+<br><br>
+<img width="1501" height="1070" alt="Screenshot 2026-12-19 070320" src="https://github.com/user-attachments/assets/1a1e70cb-8d1a-48e3-b17a-785599180f7c" />
+<br><br>
+
+- Create a Help Desk name, and Default Email (this will receive emails from customers)
 - Admin User
-  - Put yourself for Admin User (first name/last name)
   - Email (must be different than Default Email)
   - Username:  adminuser
   - Password:  Password1
+<br><br>
+<img width="1045" height="917" alt="Screenshot 2026-12-19 071427" src="https://github.com/user-attachments/assets/e07932ef-4b47-462f-a96d-13814d23e4dd" />
+<br><br>
 
 (Keep this screen open for now)
 
 Open osTicket-installation-Files folder
-- Install HeidiSQL_12.3.0.6589_Setup
-  - Click New
-  - User: root
-  - Password: root
-  - Click Open
-  - Right-click Unnamed/create new/Database
-  - Name: osTicket, click OK
+- Click on 'Install HeidiSQL_12.3.0.6589_Setup'
+<br><br>
+<img width="1060" height="862" alt="Screenshot 2026-12-19 071852" src="https://github.com/user-attachments/assets/16e19b18-3d08-4373-afb4-593f64fd4258" />
+<br><br>
 
+- Follow the prompts, than 'Install'. Once the installation is complete select 'Skip'
+<br><br>
+<img width="500" height="582" alt="Screenshot 2026-12-19 072246" src="https://github.com/user-attachments/assets/3e2e0634-8a20-49b2-bdbb-cbe43a9f8fcf" />
+<br><br>
 
+- Select 'New'
+- User: root
+- Password: root
+- Click 'Open'
+<br><br>
+<img width="887" height="628" alt="Screenshot 2026-12-19 072629" src="https://github.com/user-attachments/assets/409a77f5-abbe-4439-a101-3d62756c44f4" />
+<br><br>
+
+- Right-click Unnamed/create new/Database
+<br><br>
+<img width="1191" height="763" alt="Screenshot 2026-12-19 072915" src="https://github.com/user-attachments/assets/28499f2f-7e88-49be-92c3-eba2f403acb6" />
+<br><br>
+
+- Name: osTicket, click OK
+<br><br>
+<img width="1187" height="762" alt="Screenshot 2026-12-19 073125" src="https://github.com/user-attachments/assets/5e9e49c5-40f5-47f0-8a75-3aa5130baf9e" />
+<br><br>
 
 Return to the osTicket browser
 - mySQLDatabase: osTicket
 - mySQL Username: root
 - mySQL Password: root
-- Click Install Now
-
+- Click 'Install Now'
+<br><br>
+<img width="1528" height="1007" alt="Screenshot 2026-12-19 073433" src="https://github.com/user-attachments/assets/c4e2f85a-f5d4-480d-b68d-a116f50b93c7" />
+<br><br>
 
 
