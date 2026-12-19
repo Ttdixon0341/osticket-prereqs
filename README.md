@@ -275,12 +275,12 @@ Assign Permissions: ost-config.php
 
 - Click on the Security tab, select Advanced
 <br><br>
-
+<img width="561" height="677" alt="Screenshot 2026-12-19 063516" src="https://github.com/user-attachments/assets/54b3fc67-d59c-4c12-b88e-beb99f29db95" />
 <br><br>
 
 - Click on Disable inheritance, Select 'Remove all inherited permissions from this object'
 <br><br>
-
+<img width="1046" height="663" alt="Screenshot 2026-12-19 063650" src="https://github.com/user-attachments/assets/c4275a9f-09b4-4109-92ec-be14871b51dc" />
 <br><br>
 
 - Click 'Add'
