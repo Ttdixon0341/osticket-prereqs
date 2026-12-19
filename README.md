@@ -268,14 +268,40 @@ Rename: ost-config.php
 <br><br>
 
 Assign Permissions: ost-config.php
-- Right-click 'ost-config.php', select Properties
-- Click on Security tab, select Advanced
-- Click on Disable inheritance, (Remove all inherited permissions from this object)
-- Click Add, Select a principle
-- Type "everyone", click Check Names, click OK
-- Select Full Control, click OK
+- Right-click 'ost-config.php', select 'Properties'
+<br><br>
+<img width="1020" height="976" alt="Screenshot 2026-12-19 063117" src="https://github.com/user-attachments/assets/36fc1bbe-c1c5-483d-a007-c68504596192" />
+<br><br>
 
-31:00
+- Click on the Security tab, select Advanced
+<br><br>
+
+<br><br>
+
+- Click on Disable inheritance, Select 'Remove all inherited permissions from this object'
+<br><br>
+
+<br><br>
+
+- Click 'Add'
+<br><br>
+
+<br><br>
+
+- Click on 'Select a principle'
+<br><br>
+
+<br><br>
+
+- Type "everyone", click Check Names, click OK
+<br><br>
+
+<br><br>
+
+- Select 'Full Control', click 'OK', then 'Apply'
+<br><br>
+
+<br><br>
 
 Giving Everyone full control is for training purposes only
 
