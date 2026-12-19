@@ -285,22 +285,22 @@ Assign Permissions: ost-config.php
 
 - Click 'Add'
 <br><br>
-
+<img width="1061" height="674" alt="Screenshot 2026-12-19 063826" src="https://github.com/user-attachments/assets/e18c3bba-a84c-4f42-9f53-463091106b59" />
 <br><br>
 
 - Click on 'Select a principle'
 <br><br>
-
+<img width="1251" height="743" alt="Screenshot 2026-12-19 063840" src="https://github.com/user-attachments/assets/cbdc7767-b5d5-4be9-ae3d-5c1bb34c5609" />
 <br><br>
 
 - Type "everyone", click Check Names, click OK
 <br><br>
-
+<img width="678" height="382" alt="Screenshot 2026-12-19 064025" src="https://github.com/user-attachments/assets/d5da799e-1d5a-4166-811c-038d82de99ca" />
 <br><br>
 
 - Select 'Full Control', click 'OK', then 'Apply'
 <br><br>
-
+<img width="1243" height="748" alt="Screenshot 2026-12-19 064105" src="https://github.com/user-attachments/assets/1d67b0d2-dae6-4ef8-a409-b914ee5a4dcc" />
 <br><br>
 
 Giving Everyone full control is for training purposes only
