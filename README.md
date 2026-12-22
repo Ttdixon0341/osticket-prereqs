@@ -158,7 +158,7 @@ Open the osTicket-installation-Files folder
 <br><br>
 
 Create the directory C: \PHP
-- Within your osTicket VM, right-click Start/File Explorer
+- Within your osTicket VM, right-click Start, select 'File Explorer'
 <br><br>
 <img width="713" height="1074" alt="Screenshot 2026-12-10 064720" src="https://github.com/user-attachments/assets/0ffafe4d-d79a-49e9-a597-5cd2eee6dcca" />
 <br><br>
@@ -187,7 +187,7 @@ Create the directory C: \PHP
 <br><br>
 
 - Double-click on 'OS (C:)'
-- Select the 'PHP' folder, click on 'Select Folder', 'Extract' (this should have the unzipped data placed inside the PHP folder)
+- Left-click the 'PHP' folder, click on 'Select Folder', 'Extract' (this will have the unzipped data placed inside the PHP folder)
 <br><br>
 <img width="994" height="663" alt="Screenshot 2026-12-10 065724" src="https://github.com/user-attachments/assets/685aec5d-e592-468a-b6f6-c46eb0eddbcb" />
 <br><br>
@@ -197,7 +197,7 @@ Create the directory C: \PHP
 <img width="989" height="989" alt="Screenshot 2026-12-10 074043" src="https://github.com/user-attachments/assets/aca747b6-d65a-4133-8981-7b3ac0f6a286" />
 <br><br>
 
--Double-click 'PHP Manager
+-Double-click 'PHP Manager'
 <br><br>
 <img width="1463" height="765" alt="Screenshot 2026-12-10 074335" src="https://github.com/user-attachments/assets/c48cd663-8943-4bc2-81a1-d88e8b013262" />
 <br><br>
