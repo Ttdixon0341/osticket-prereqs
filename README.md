@@ -366,6 +366,6 @@ Return to the osTicket browser
 <br><br>
 
 - To sign in as an admin user go to http://localhost/osTicket/scp/login.php
- - Username: Adminuser
- - Password: Password1
+  - Username: Adminuser
+  - Password: Password1
 - To sign in as a normal employee (End User) to create a "ticket" go to http://localhost/osTicket/
