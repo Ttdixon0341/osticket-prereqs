@@ -295,7 +295,6 @@ Assign Permissions: ost-config.php
 <br><br>
 
 - Type "everyone", click Check Names, click OK
-  - (This is for training purposes only, so the lab will work)
 <br><br>
 <img width="678" height="382" alt="Screenshot 2026-12-19 064025" src="https://github.com/user-attachments/assets/d5da799e-1d5a-4166-811c-038d82de99ca" />
 <br><br>
@@ -303,10 +302,6 @@ Assign Permissions: ost-config.php
 - Select 'Full Control', click 'OK', then 'Apply'
 <br><br>
 <img width="1243" height="748" alt="Screenshot 2026-12-19 064105" src="https://github.com/user-attachments/assets/1d67b0d2-dae6-4ef8-a409-b914ee5a4dcc" />
-<br><br>
-
-<br><br>
-Giving Everyone full control is for training purposes only
 <br><br>
 
 Return to Internet Information Services (IIS), Run as Administrator
