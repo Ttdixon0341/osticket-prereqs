@@ -31,7 +31,7 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 
 - Open Azure
 - Go to “search” at the top and type “Virtual Machines”
-- Select 'Create +' and select Virtual Machine
+- Select '+ Create' and select Virtual Machine
 <br><br>
 <img width="1360" height="897" alt="Screenshot 2026-12-07 141433" src="https://github.com/user-attachments/assets/41abc0f7-3dd7-4113-92a5-030991782bce" />
 <br><br>
