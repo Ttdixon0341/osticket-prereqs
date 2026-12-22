@@ -304,7 +304,7 @@ Assign Permissions: ost-config.php
 <img width="1243" height="748" alt="Screenshot 2026-12-19 064105" src="https://github.com/user-attachments/assets/1d67b0d2-dae6-4ef8-a409-b914ee5a4dcc" />
 <br><br>
 
-Return to Internet Information Services (IIS), Run as Administrator
+- Return to Internet Information Services (IIS), Run as Administrator
 - Go to sites/Default Web Site/osTicket
 - On the right, click “Browse *:80”
 <br><br>
