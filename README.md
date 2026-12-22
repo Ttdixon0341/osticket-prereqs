@@ -240,7 +240,7 @@ An extension is an additional software component that adds specific functionalit
 
 In the case of osTicket, extensions provide additional functionality that allows the system to perform certain tasks, such as processing data, connecting to databases, and handling specific operations.
 
-- Return to Internet Information Services (IIS) Manager as an Admin. Once again click on 'restart' (like you did before)
+- Return to Internet Information Services (IIS) Manager, Run as Administrator. Once again click on 'restart' (like you did before)
 - Within IIS, click the arrow to the left of 'Sites', than the arrow to the left of 'Default Web Site'. Double-click on 'osTicket'
 - Click on PHP Manager
 <br><br>
@@ -305,7 +305,7 @@ Assign Permissions: ost-config.php
 <br><br>
 
 - Return to Internet Information Services (IIS), Run as Administrator
-- Go to sites/Default Web Site/osTicket
+- On the left side go to osTicket-VM/Sites/Default Web Site/osTicket
 - On the right, click “Browse *:80”
 <br><br>
 <img width="1452" height="760" alt="Screenshot 2026-12-19 070018" src="https://github.com/user-attachments/assets/fee48982-db8c-4dbb-8901-c5f4d1e17b51" />
