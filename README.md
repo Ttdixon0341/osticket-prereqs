@@ -351,7 +351,7 @@ Assign Permissions: ost-config.php
 <img width="1191" height="763" alt="Screenshot 2026-12-19 072915" src="https://github.com/user-attachments/assets/28499f2f-7e88-49be-92c3-eba2f403acb6" />
 <br><br>
 
-- Name: osTicket, click OK
+- Name: "osTicket", click OK
 <br><br>
 <img width="1187" height="762" alt="Screenshot 2026-12-19 073125" src="https://github.com/user-attachments/assets/5e9e49c5-40f5-47f0-8a75-3aa5130baf9e" />
 <br><br>
