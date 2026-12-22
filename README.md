@@ -89,7 +89,8 @@ Within Remote Desktop Connection, type in the osTicket VM public IP address you 
 <img width="1081" height="943" alt="Screenshot 2026-12-07 164752" src="https://github.com/user-attachments/assets/ad922eb7-1e6a-48b0-a680-ad5540ef5f42" />
 <br><br>
 
-- Download the [osTicket-Installation-Files.zip](https://github.com/Ttdixon0341/osticket-prereqs/releases/download/V1.0/osTicket-Installation-Files.zip) onto your   computer.
+- Download the [osTicket-Installation-Files.zip](https://github.com/Ttdixon0341/osticket-prereqs/releases/download/V1.0/osTicket-Installation-Files.zip) onto your computer.
+ - You can also, while in the osTicket VM, go into Gibhub to this project and download it directly into the VM desktop.
 - Go to your downloads folder. Right-click the file, click on 'cut'
 <br><br>
 <img width="1447" height="1017" alt="Screenshot 2026-12-07 174221" src="https://github.com/user-attachments/assets/56328f11-5c1c-4dd9-81ab-eef54f4cd585" />
