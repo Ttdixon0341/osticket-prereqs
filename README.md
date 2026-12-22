@@ -327,7 +327,7 @@ Assign Permissions: ost-config.php
 
 (Keep this screen open for now)
 
-Open osTicket-installation-Files folder
+- Open osTicket-installation-Files folder
 - Click on 'Install HeidiSQL_12.3.0.6589_Setup'
 <br><br>
 <img width="1060" height="862" alt="Screenshot 2026-12-19 071852" src="https://github.com/user-attachments/assets/16e19b18-3d08-4373-afb4-593f64fd4258" />
