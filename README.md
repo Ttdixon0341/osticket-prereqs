@@ -75,7 +75,7 @@ __!! NOTE: It is NOT good practice to put passwords like this in plain/readable 
 <img width="1235" height="985" alt="Screenshot 2026-12-07 163759" src="https://github.com/user-attachments/assets/b95eba1e-157e-450f-b1fc-fa85babc63d0" />
 <br><br>
 
-Within Remote Desktop Connection, type in the osTicket VM public IP address you copied from earlier. Hit 'Connect'
+Within Remote Desktop Connection, type in the osTicket VM public IP address you just copied. Hit 'Connect'
 <br><br>
 <img width="1020" height="610" alt="Screenshot 2026-12-07 164227" src="https://github.com/user-attachments/assets/b273d966-bb28-4872-ae61-3d08e216b53b" />
 <br><br>
