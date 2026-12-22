@@ -220,7 +220,7 @@ Install osTicket-v1.15.8
 <img width="1188" height="931" alt="Screenshot 2026-12-14 140811" src="https://github.com/user-attachments/assets/fbbe563a-ec89-464f-a289-0719ba6c4ab2" />
 <br><br>
 
-- Go into the unzipped version of osTicket-v1.15.0. Right-click on 'upload', Click on 'Copy'
+- Go into the unzipped version of osTicket-v1.15.0 folder. Right-click on 'upload', Click on 'Copy'
 <br><br>
 <img width="1169" height="928" alt="Screenshot 2026-12-14 142628" src="https://github.com/user-attachments/assets/72a2e2c0-c38e-4115-a904-31ae46c38eff" />
 <br><br>
