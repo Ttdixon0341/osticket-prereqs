@@ -50,9 +50,7 @@ This tutorial outlines the prerequisites and installation of the open-source hel
   - Verify administrator login access
   - Verify end-user access and ticket creation
 
-<h2>Installation Steps</h2>
-Phase 1: Prepare the Azure Infrastructure
-<h2>Installation Steps</h2>
+<h2>Phase 1: Prepare the Azure Infrastructure</h2>
 
 Step 1: Create the osTicket Virtual Machine
 
