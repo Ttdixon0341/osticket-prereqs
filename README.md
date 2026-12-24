@@ -22,7 +22,6 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <h2>High-Level Deployment and Configuration Steps</h2>
 
 - Phase 1: Prepare the Azure Infrastructure
-  - Create an Azure Resource Group
   - Create the osTicket Virtual Machine
   - Configure the Virtual Machine and operating system
   - Connect to the Virtual Machine using Remote Desktop
@@ -52,6 +51,10 @@ This tutorial outlines the prerequisites and installation of the open-source hel
   - Verify end-user access and ticket creation
 
 <h2>Installation Steps</h2>
+Phase 1: Prepare the Azure Infrastructure
+<h2>Installation Steps</h2>
+
+Step 1: Create the osTicket Virtual Machine
 
 - Open Azure
 - Go to “search” at the top and type “Virtual Machines”
