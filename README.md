@@ -115,7 +115,7 @@ Within Remote Desktop Connection, type in the osTicket VM public IP address you 
 <img width="1081" height="943" alt="Screenshot 2026-12-07 164752" src="https://github.com/user-attachments/assets/ad922eb7-1e6a-48b0-a680-ad5540ef5f42" />
 <br><br>
 
-<h2>Phase 2: Install and Configure the Web Server<h2>
+<h2>Phase 2: Install and Configure the Web Server</h2>
 
 Step 3: Install Internet Information Services (IIS)
 
