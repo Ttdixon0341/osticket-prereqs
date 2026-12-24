@@ -29,12 +29,27 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 - Phase 2: Install and Configure the Web Server
   - Install Internet Information Services (IIS)
   - Enable CGI within IIS
-o	Install PHP Manager, URL Rewrite, and Visual C++ Redistributable
-o	Install and configure MySQL
-o	Extract and configure PHP
-o	Register PHP with IIS
-
-
+  - Install PHP Manager, URL Rewrite, and Visual C++ Redistributable
+  - Install and configure MySQL
+  - Extract and configure PHP
+  - Register PHP with IIS
+- Phase 3: Deploy and Configure osTicket
+  - Extract the osTicket installation files
+  - Deploy osTicket to the IIS web directory
+  - Enable the required PHP extensions
+  - Rename the osTicket configuration file
+  - Configure permissions for the osTicket configuration file
+- Phase 4: Configure the osTicket Database
+  - Install and configure HeidiSQL
+  - Create the osTicket database
+  - Configure the database connection settings within osTicket
+- Phase 5: Complete osTicket Installation and Verify Functionality
+  - Launch the osTicket installation wizard through IIS
+  - Configure the Help Desk name and email settings
+  - Create the administrator account
+  - Complete the osTicket installation
+  - Verify administrator login access
+  - Verify end-user access and ticket creation
 
 <h2>Installation Steps</h2>
 
