@@ -29,7 +29,7 @@ This tutorial outlines the prerequisites and installation of the open-source hel
   - Enable CGI within IIS
   - Install PHP Manager, URL Rewrite, and Visual C++ Redistributable
   - Install and configure MySQL
-  - Extract and configure PHP
+  - Create PHP folder, Extract files then configure PHP
   - Register PHP with IIS
 - Phase 3: Deploy and Configure osTicket
   - Extract the osTicket installation files
@@ -117,7 +117,7 @@ Within Remote Desktop Connection, type in the osTicket VM public IP address you 
 
 <h2>Phase 2: Install and Configure the Web Server</h2>
 
-Step 3: Install Internet Information Services (IIS)
+Step 1: Install Internet Information Services (IIS)
 
 - Download the [osTicket-Installation-Files.zip](https://github.com/Ttdixon0341/osticket-prereqs/releases/download/V1.0/osTicket-Installation-Files.zip) onto your computer.
   - You can also, while in the osTicket VM, go into Gibhub to this project and download it directly into the VM desktop.
@@ -149,7 +149,7 @@ Now we need to install a web server
 <img width="1644" height="1068" alt="Screenshot 2026-12-07 150619" src="https://github.com/user-attachments/assets/48a0a77c-384e-41ea-8c2a-2e9b984160d8" />
 <br><br>
 
-Step 4: Enable CGI within IIS
+Step 2: Enable CGI within IIS
 
 - Click the + button to the left of 'Internet Information Services'
   - Go to Internet Information Services/World Wide Web Services/Application Development Services
@@ -158,7 +158,7 @@ Step 4: Enable CGI within IIS
 <img width="1433" height="767" alt="Screenshot 2026-12-07 151041" src="https://github.com/user-attachments/assets/b8c74f1a-0ac8-4c42-9d21-ce7be9dfe939" />
 <br><br>
 
-Step 5: Install PHP Manager, URL Rewrite, and Visual C++ Redistributable
+Step 3: Install PHP Manager, URL Rewrite, and Visual C++ Redistributable
 
 Open the osTicket-installation-Files folder
 - Double-click:  PHPManagerForIIS_V1.5.0 to install (say YES to everything during installation)
@@ -168,7 +168,7 @@ Open the osTicket-installation-Files folder
 <img width="1467" height="787" alt="Screenshot 2026-12-09 103129" src="https://github.com/user-attachments/assets/d1cc76fb-5fc1-4b63-8670-a2a87e8d80b8" />
 <br><br>
 
-Step 6: Install and configure MySQL
+Step 4: Install and configure MySQL
 
 - Double-click:  mysql-5.5.62-win32 to install
   - Choose Setup Type:  Typical
@@ -192,6 +192,8 @@ Step 6: Install and configure MySQL
 <br><br>
 <img width="1472" height="796" alt="Screenshot 2026-12-09 102849" src="https://github.com/user-attachments/assets/6928ec76-65f5-42c3-b523-22033734a368" />
 <br><br>
+
+Step 5: Create PHP folder, Extract files then configure PHP
 
 Create the directory C: \PHP
 - Within your osTicket VM, right-click Start, select 'File Explorer'
@@ -227,6 +229,8 @@ Create the directory C: \PHP
 <br><br>
 <img width="994" height="663" alt="Screenshot 2026-12-10 065724" src="https://github.com/user-attachments/assets/685aec5d-e592-468a-b6f6-c46eb0eddbcb" />
 <br><br>
+
+Step 6: Register PHP with IIS
 
 - Left-click Start, type “IIS”, select 'Run as Administrator'
 <br><br>
