@@ -23,7 +23,6 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 
 - Phase 1: Prepare the Azure Infrastructure
   - Create the osTicket Virtual Machine
-  - Configure the Virtual Machine and operating system
   - Connect to the Virtual Machine using Remote Desktop
 - Phase 2: Install and Configure the Web Server
   - Install Internet Information Services (IIS)
@@ -88,6 +87,8 @@ Step 1: Create the osTicket Virtual Machine
 <br><br>
 
 __!! NOTE: It is NOT good practice to put passwords like this in plain/readable text in any documentation, ever. Best practice is to use a password manager to store passwords, such as KeePass, LastPass, or NordPass. Passwords will continue to be listed in these documents for ease of use, but please just keep security and password managers in mind, especially when it comes to working in the real world.__
+
+Step 2: Connect to the Virtual Machine using Remote Desktop
 
 - Return to the search bar at the top of the screen and again type "Virtual Machine". You should see your VM you just created.
 - Write down the public IP address
