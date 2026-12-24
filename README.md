@@ -19,6 +19,23 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 
 - Windows 11</b> (26H2)
 
+<h2>High-Level Deployment and Configuration Steps</h2>
+
+- Phase 1: Prepare the Azure Infrastructure
+  - Create an Azure Resource Group
+  - Create the osTicket Virtual Machine
+  - Configure the Virtual Machine and operating system
+  - Connect to the Virtual Machine using Remote Desktop
+- Phase 2: Install and Configure the Web Server
+  - Install Internet Information Services (IIS)
+  - Enable CGI within IIS
+o	Install PHP Manager, URL Rewrite, and Visual C++ Redistributable
+o	Install and configure MySQL
+o	Extract and configure PHP
+o	Register PHP with IIS
+
+
+
 <h2>Installation Steps</h2>
 
 - Open Azure
