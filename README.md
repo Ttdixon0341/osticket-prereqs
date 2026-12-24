@@ -115,6 +115,10 @@ Within Remote Desktop Connection, type in the osTicket VM public IP address you 
 <img width="1081" height="943" alt="Screenshot 2026-12-07 164752" src="https://github.com/user-attachments/assets/ad922eb7-1e6a-48b0-a680-ad5540ef5f42" />
 <br><br>
 
+<h2>Phase 2: Install and Configure the Web Server<h2>
+
+Step 3: Install Internet Information Services (IIS)
+
 - Download the [osTicket-Installation-Files.zip](https://github.com/Ttdixon0341/osticket-prereqs/releases/download/V1.0/osTicket-Installation-Files.zip) onto your computer.
   - You can also, while in the osTicket VM, go into Gibhub to this project and download it directly into the VM desktop.
 - Go to your downloads folder. Right-click the file, click on 'cut'
