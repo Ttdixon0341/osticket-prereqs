@@ -37,8 +37,8 @@ This tutorial outlines the prerequisites and installation of the open-source hel
   - Rename the osTicket configuration file
   - Configure permissions for the osTicket configuration file
 - Phase 4: Configure the osTicket Database
-  - Install and configure HeidiSQL
   - Create the osTicket database
+  - Install and configure HeidiSQL
   - Configure the database connection settings within osTicket
 - Phase 5: Complete osTicket Installation and Verify Functionality
   - Launch the osTicket installation wizard through IIS
@@ -273,17 +273,17 @@ Install osTicket-v1.15.8
 <img width="1129" height="872" alt="Screenshot 2026-12-14 143200" src="https://github.com/user-attachments/assets/85e8ce80-f8c5-4c01-8f7f-eaea1a76eba2" />
 <br><br>
 
-- Once copied, rename upload folder to "osTicket"
+- Once copied, rename the 'upload' folder to "osTicket"
 
 Step 2: Enable the required PHP extensions
 
-Several extensions required for osTicket to function properly will now be enabled and loaded.
+(Several extensions required for osTicket to function properly will now be enabled and loaded)
 
 __What is an extension?__
 
 An extension is an additional software component that adds specific functionality to an application. Think of it as an add-on that provides features or capabilities the application needs to operate correctly.
 
-In the case of osTicket, extensions provide additional functionality that allows the system to perform certain tasks, such as processing data, connecting to databases, and handling specific operations.
+(In the case of osTicket, extensions provide additional functionality that allows the system to perform certain tasks, such as processing data, connecting to databases, and handling specific operations)
 
 - Return to Internet Information Services (IIS) Manager, Run as Administrator. Once again click on 'restart' (like you did before)
 - Within IIS, click the arrow to the left of 'Sites', than the arrow to the left of 'Default Web Site'. Double-click on 'osTicket'
@@ -351,6 +351,10 @@ Step 4: Configure permissions for the osTicket configuration file
 <img width="1243" height="748" alt="Screenshot 2026-12-19 064105" src="https://github.com/user-attachments/assets/1d67b0d2-dae6-4ef8-a409-b914ee5a4dcc" />
 <br><br>
 
+<h2>Phase 4: Configure the osTicket Database</h2>
+
+Step 1: Create the osTicket database
+
 - Return to Internet Information Services (IIS), Run as Administrator
 - On the left side go to osTicket-VM/Sites/Default Web Site/osTicket
 - On the right, click “Browse *:80”
@@ -373,6 +377,8 @@ Step 4: Configure permissions for the osTicket configuration file
 <br><br>
 
 (Keep this screen open for now)
+
+Step 2: Install and configure HeidiSQL
 
 - Open osTicket-installation-Files folder
 - Click on 'HeidiSQL_12.3.0.6589_Setup' to install
