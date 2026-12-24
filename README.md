@@ -33,7 +33,6 @@ This tutorial outlines the prerequisites and installation of the open-source hel
   - Register PHP with IIS
 - Phase 3: Deploy and Configure osTicket
   - Extract the osTicket installation files
-  - Deploy osTicket to the IIS web directory
   - Enable the required PHP extensions
   - Rename the osTicket configuration file
   - Configure permissions for the osTicket configuration file
@@ -253,6 +252,10 @@ Step 6: Register PHP with IIS
 <img width="1439" height="751" alt="Screenshot 2026-12-10 080109" src="https://github.com/user-attachments/assets/2ba35068-c2bf-4240-b8d7-862bdb5a230c" />
 <br><br>
 
+<h2>Phase 3: Deploy and Configure osTicket</h2>
+
+Step 1: Extract the osTicket installation files
+
 Install osTicket-v1.15.8
 - Go into the osTicket-Installation-Files
 - Right-click 'osTicket-v1.15.8'. Select 'Extract All', hit 'Extract'.
@@ -271,6 +274,8 @@ Install osTicket-v1.15.8
 <br><br>
 
 - Once copied, rename upload folder to "osTicket"
+
+Step 2: Enable the required PHP extensions
 
 Several extensions required for osTicket to function properly will now be enabled and loaded.
 
@@ -301,14 +306,16 @@ In the case of osTicket, extensions provide additional functionality that allows
   - php_intl.dll
   - php_opcache.dll
 
-Rename: ost-config.php
+Step 3: Rename the osTicket configuration file
+
 - Go to C:\inetpub\wwwroot\osTicket\include\ost-sampleconfig.php
 - Rename 'ost-sampleconfig.php' to 'ost-config.php'
 <br><br>
 <img width="1168" height="1014" alt="Screenshot 2026-12-14 150017" src="https://github.com/user-attachments/assets/cf47738e-a295-4b7e-9e9f-0ae03a38a64f" />
 <br><br>
 
-Assign Permissions: ost-config.php
+Step 4: Configure permissions for the osTicket configuration file
+
 - Right-click 'ost-config.php', select 'Properties'
 <br><br>
 <img width="1020" height="976" alt="Screenshot 2026-12-19 063117" src="https://github.com/user-attachments/assets/36fc1bbe-c1c5-483d-a007-c68504596192" />
