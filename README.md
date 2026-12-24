@@ -206,7 +206,7 @@ Create the directory C: \PHP
 <img width="1169" height="1068" alt="Screenshot 2026-12-10 064822" src="https://github.com/user-attachments/assets/eb91f6e8-ebeb-4bd0-b67b-ced9aa0fd06b" />
 <br><br>
 
-- Name the new folder called “PHP”, hit Enter
+- Name the new folder “PHP”, hit Enter
 <br><br>
 <img width="1163" height="1074" alt="Screenshot 2026-12-10 064853" src="https://github.com/user-attachments/assets/b8ba57a4-c35f-423b-b6d3-9b160865e979" />
 <br><br>
