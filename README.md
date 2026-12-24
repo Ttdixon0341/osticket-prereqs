@@ -87,7 +87,6 @@ Step 1: Create the osTicket Virtual Machine
 <br><br>
 
 __!! NOTE: It is NOT good practice to put passwords like this in plain/readable text in any documentation, ever. Best practice is to use a password manager to store passwords, such as KeePass, LastPass, or NordPass. Passwords will continue to be listed in these documents for ease of use, but please just keep security and password managers in mind, especially when it comes to working in the real world.__
-
 <br><br>
 Step 2: Connect to the Virtual Machine using Remote Desktop
 
