@@ -39,12 +39,8 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 - Phase 4: Configure the osTicket Database
   - Create the osTicket database
   - Install and configure HeidiSQL
-  - Configure the database connection settings within osTicket
 - Phase 5: Complete osTicket Installation and Verify Functionality
-  - Launch the osTicket installation wizard through IIS
-  - Configure the Help Desk name and email settings
-  - Create the administrator account
-  - Complete the osTicket installation
+  - Finish creating Help Desk and Administrator account
   - Verify administrator login access
   - Verify end-user access and ticket creation
 
@@ -309,7 +305,7 @@ An extension is an additional software component that adds specific functionalit
 Step 3: Rename the osTicket configuration file
 
 - Go to C:\inetpub\wwwroot\osTicket\include\ost-sampleconfig.php
-- Rename 'ost-sampleconfig.php' to 'ost-config.php'
+- Rename 'ost-sampleconfig.php' to "ost-config.php"
 <br><br>
 <img width="1168" height="1014" alt="Screenshot 2026-12-14 150017" src="https://github.com/user-attachments/assets/cf47738e-a295-4b7e-9e9f-0ae03a38a64f" />
 <br><br>
@@ -409,6 +405,10 @@ Step 2: Install and configure HeidiSQL
 <img width="1187" height="762" alt="Screenshot 2026-12-19 073125" src="https://github.com/user-attachments/assets/5e9e49c5-40f5-47f0-8a75-3aa5130baf9e" />
 <br><br>
 
+<h2>Phase 5: Complete osTicket Installation and Verify Functionality</h2>
+
+Step 1: Finish creating Help Desk and Administrator account
+
 Return to the osTicket browser
 - mySQLDatabase: osTicket
 - mySQL Username: root
@@ -418,7 +418,12 @@ Return to the osTicket browser
 <img width="1528" height="1007" alt="Screenshot 2026-12-19 073433" src="https://github.com/user-attachments/assets/c4e2f85a-f5d4-480d-b68d-a116f50b93c7" />
 <br><br>
 
-- To sign in as an admin user (while in the VM) go to http://localhost/osTicket/scp/login.php
+Step 2: Verify administrator login access
+
+- To sign in as an admin user (must be in the VM) go to http://localhost/osTicket/scp/login.php
   - Username: adminuser
   - Password: Password1
-- To sign in as a normal employee (End User) to create a "ticket" (while in the VM) go to http://localhost/osTicket/
+
+Step 3: Verify end-user access and ticket creation
+
+- To sign in as a normal employee (End User) to create a "ticket" (must be in the VM) go to http://localhost/osTicket/
