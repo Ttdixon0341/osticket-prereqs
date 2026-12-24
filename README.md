@@ -149,12 +149,16 @@ Now we need to install a web server
 <img width="1644" height="1068" alt="Screenshot 2026-12-07 150619" src="https://github.com/user-attachments/assets/48a0a77c-384e-41ea-8c2a-2e9b984160d8" />
 <br><br>
 
+Step 4: Enable CGI within IIS
+
 - Click the + button to the left of 'Internet Information Services'
   - Go to Internet Information Services/World Wide Web Services/Application Development Services
   - Select 'CGI', hit OK
 <br><br>
 <img width="1433" height="767" alt="Screenshot 2026-12-07 151041" src="https://github.com/user-attachments/assets/b8c74f1a-0ac8-4c42-9d21-ce7be9dfe939" />
 <br><br>
+
+Step 5: Install PHP Manager, URL Rewrite, and Visual C++ Redistributable
 
 Open the osTicket-installation-Files folder
 - Double-click:  PHPManagerForIIS_V1.5.0 to install (say YES to everything during installation)
@@ -163,6 +167,8 @@ Open the osTicket-installation-Files folder
 <br><br>
 <img width="1467" height="787" alt="Screenshot 2026-12-09 103129" src="https://github.com/user-attachments/assets/d1cc76fb-5fc1-4b63-8670-a2a87e8d80b8" />
 <br><br>
+
+Step 6: Install and configure MySQL
 
 - Double-click:  mysql-5.5.62-win32 to install
   - Choose Setup Type:  Typical
